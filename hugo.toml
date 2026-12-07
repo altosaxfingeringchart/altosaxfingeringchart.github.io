@@ -1,0 +1,12 @@
+baseURL = "https://altosaxfingeringchart.github.io/"   # GANTI dengan domain asli sebelum deploy
+locale = "en-US"
+title = "Alto Sax Fingering Guide"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+description = "Interactive alto sax fingering chart with every note from low B♭ to high F♯, alternate fingerings, finger-change helper and a free printable PDF."
+ogImage = "og.png"
+
+[minify]
+minifyOutput = true

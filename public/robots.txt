@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://altosaxfingeringchart.github.io/sitemap.xml

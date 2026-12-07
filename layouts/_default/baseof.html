@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="{{ "/" | relURL }}">🎷 {{ site.Title }}</a>
+{{ range site.Sections.ByWeight }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+</div></header>
+<main class="wrap">{{ block "main" . }}{{ end }}</main>
+<footer><div class="wrap"><span class="muted">Independent study aid. Not affiliated with any instrument maker.</span></div></footer>
+</body>
+</html>

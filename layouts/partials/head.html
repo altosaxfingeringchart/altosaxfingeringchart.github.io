@@ -1,0 +1,33 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{- $title := .Params.seo_title | default (cond .IsHome .Title (printf "%s | %s" .Title site.Title)) }}
+{{- $desc := .Description | default site.Params.description }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+{{- if or (eq .Kind "404") (and .IsPage (not .RawContent)) }}
+<meta name="robots" content="noindex,follow">
+{{- else }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- end }}
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:image" content="{{ site.Params.ogImage | absURL }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+{{- $css := resources.Get "css/main.css" | minify }}
+<style>{{ $css.Content | safeCSS }}</style>
+{{- $page := dict "@type" (cond .IsSection "CollectionPage" "WebPage") "name" $title "url" .Permalink "description" $desc "inLanguage" "en" }}
+{{- $graph := slice $page }}
+{{- if .IsHome }}
+{{- $graph = $graph | append (dict "@type" "WebSite" "name" site.Title "url" .Permalink) }}
+{{- else }}
+{{- $items := slice }}
+{{- range $i, $p := (.Ancestors.Reverse | append .) }}
+{{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.LinkTitle "item" $p.Permalink) }}
+{{- end }}
+{{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $items) }}
+{{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

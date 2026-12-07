@@ -1,0 +1,77 @@
+{{ define "main" }}
+{{ $d := hugo.Data.fingerings }}
+<h1>Alto Sax Fingering Chart</h1>
+<p class="lead">Tap a note to see which keys to press. All notes from low B♭ to high F♯, with alternate fingerings and concert pitch.</p>
+
+<section id="chart" class="card chart no-print" aria-label="Interactive fingering chart">
+<div id="main-sax">{{ partial "sax.html" . }}</div>
+<div>
+<div class="readout" aria-live="polite">
+<p class="big" id="name">G4</p>
+<p class="muted" id="concert">Sounds as concert B♭3</p>
+<p id="keys">Press: left 1, left 2, left 3</p>
+</div>
+<div class="row" id="alts" style="min-height:44px"></div>
+<div class="row"><button type="button" id="prev">← Lower</button><button type="button" id="next">Higher →</button><button type="button" id="play">▶ Hear it</button></div>
+{{ range slice "Low" "Middle" "Upper" "Palm keys" }}
+<p class="muted" style="margin:8px 0 4px">{{ . }}</p>
+<div class="notes">{{ range where $d.notes "register" . }}<button type="button" data-id="{{ .id }}" aria-pressed="false">{{ .name }}</button>{{ end }}</div>
+{{ end }}
+</div>
+</section>
+
+<div class="card download no-print">
+<a class="btn" href="{{ "downloads/alto-sax-fingering-chart.pdf" | relURL }}" download>⬇ Download PDF chart</a>
+<span class="muted">Free printable A4, all notes with diagrams.</span>
+</div>
+
+<section id="finger-path" class="no-print">
+<h2>Finger Path: what moves between two notes?</h2>
+<p>Pick two notes. Dashed red keys are released, green keys are added. The shortest standard or alternate combination is chosen. Fewest keys is a guide, not always the most comfortable choice.</p>
+<div class="card">
+<div class="row">
+<label>From <select id="from">{{ range $i, $n := $d.notes }}<option value="{{ $i }}">{{ $n.full }}</option>{{ end }}</select></label>
+<label>To <select id="to">{{ range $i, $n := $d.notes }}<option value="{{ $i }}">{{ $n.full }}</option>{{ end }}</select></label>
+</div>
+<div class="pair"><figure id="from-fig"><figcaption id="from-cap">&nbsp;</figcaption></figure><figure id="to-fig"><figcaption id="to-cap">&nbsp;</figcaption></figure></div>
+<div aria-live="polite">
+<p class="lift-t"><strong>Release:</strong> <span id="lift"></span></p>
+<p class="press-t"><strong>Add:</strong> <span id="press"></span></p>
+<p id="tip"></p>
+</div>
+</div>
+</section>
+
+<section id="melody">
+<h2>Melody Strip: turn notes into fingerings</h2>
+<div class="no-print">
+<p>Type written alto sax notes such as <code>G A B C D5</code>. Without an octave number, a note is placed between D4 and C♯5.</p>
+<form id="tune-form">
+<label for="tune">Your notes</label>
+<input type="text" id="tune" value="B A G A B B B" autocomplete="off" spellcheck="false">
+<div class="row"><button type="submit">Show fingerings</button><button type="button" id="print">Print strip</button><button type="button" id="share">Copy share link</button></div>
+</form>
+<p id="bad" aria-live="polite"></p>
+</div>
+<div class="strip" id="strip"></div>
+</section>
+
+<section class="no-print">
+<h2>All alto sax fingerings</h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Written note</th><th scope="col">Concert pitch</th><th scope="col">Keys to press</th></tr></thead>
+<tbody>
+{{ range $d.notes }}<tr><th scope="row">{{ .full }}</th><td>{{ .concert }}</td><td>{{ range $i, $v := .variants }}{{ if $i }}<br><span class="muted">Alternate, {{ $v.label }}: </span>{{ end }}{{ $v.text }}{{ end }}</td></tr>
+{{ end }}</tbody>
+</table></div>
+
+{{ .Content }}
+
+<h2>Keep learning</h2>
+<ul class="grid">{{ range site.Sections.ByWeight }}<li class="card"><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a><br><span class="muted">{{ .Description }}</span></li>{{ end }}</ul>
+</section>
+
+<script type="application/json" id="data">{{ $d | jsonify | safeJS }}</script>
+{{ $js := resources.Get "js/app.js" | minify }}
+<script>{{ $js.Content | safeJS }}</script>
+{{ end }}

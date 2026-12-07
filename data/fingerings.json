@@ -1,0 +1,772 @@
+{
+ "keys": {
+  "oct": "octave key",
+  "L1": "left 1",
+  "L2": "left 2",
+  "L3": "left 3",
+  "bis": "bis key",
+  "Gs": "G♯ key",
+  "lCs": "low C♯ key",
+  "lB": "low B key",
+  "lBb": "low B♭ key",
+  "pD": "palm D",
+  "pEb": "palm E♭",
+  "pF": "palm F",
+  "R1": "right 1",
+  "R2": "right 2",
+  "R3": "right 3",
+  "sBb": "side B♭",
+  "sC": "side C",
+  "sE": "side high E",
+  "hFs": "high F♯ key",
+  "aFs": "side F♯ key",
+  "Eb": "low E♭ key",
+  "lC": "low C key"
+ },
+ "notes": [
+  {
+   "midi": 58,
+   "id": "Bb3",
+   "name": "B♭3",
+   "full": "B♭3 / A♯3",
+   "concert": "D♭3",
+   "register": "Low",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "lBb",
+      "R1",
+      "R2",
+      "R3",
+      "lC"
+     ],
+     "text": "left 1, left 2, left 3, low B♭ key, right 1, right 2, right 3, low C key"
+    }
+   ]
+  },
+  {
+   "midi": 59,
+   "id": "B3",
+   "name": "B3",
+   "full": "B3",
+   "concert": "D3",
+   "register": "Low",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "lB",
+      "R1",
+      "R2",
+      "R3",
+      "lC"
+     ],
+     "text": "left 1, left 2, left 3, low B key, right 1, right 2, right 3, low C key"
+    }
+   ]
+  },
+  {
+   "midi": 60,
+   "id": "C4",
+   "name": "C4",
+   "full": "C4",
+   "concert": "E♭3",
+   "register": "Low",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2",
+      "R3",
+      "lC"
+     ],
+     "text": "left 1, left 2, left 3, right 1, right 2, right 3, low C key"
+    }
+   ]
+  },
+  {
+   "midi": 61,
+   "id": "Cs4",
+   "name": "C♯4",
+   "full": "C♯4 / D♭4",
+   "concert": "E3",
+   "register": "Low",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "lCs",
+      "R1",
+      "R2",
+      "R3",
+      "lC"
+     ],
+     "text": "left 1, left 2, left 3, low C♯ key, right 1, right 2, right 3, low C key"
+    }
+   ]
+  },
+  {
+   "midi": 62,
+   "id": "D4",
+   "name": "D4",
+   "full": "D4",
+   "concert": "F3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "text": "left 1, left 2, left 3, right 1, right 2, right 3"
+    }
+   ]
+  },
+  {
+   "midi": 63,
+   "id": "Eb4",
+   "name": "E♭4",
+   "full": "E♭4 / D♯4",
+   "concert": "F♯3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2",
+      "R3",
+      "Eb"
+     ],
+     "text": "left 1, left 2, left 3, right 1, right 2, right 3, low E♭ key"
+    }
+   ]
+  },
+  {
+   "midi": 64,
+   "id": "E4",
+   "name": "E4",
+   "full": "E4",
+   "concert": "G3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2"
+     ],
+     "text": "left 1, left 2, left 3, right 1, right 2"
+    }
+   ]
+  },
+  {
+   "midi": 65,
+   "id": "F4",
+   "name": "F4",
+   "full": "F4",
+   "concert": "A♭3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R1"
+     ],
+     "text": "left 1, left 2, left 3, right 1"
+    }
+   ]
+  },
+  {
+   "midi": 66,
+   "id": "Fs4",
+   "name": "F♯4",
+   "full": "F♯4 / G♭4",
+   "concert": "A3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R2"
+     ],
+     "text": "left 1, left 2, left 3, right 2"
+    },
+    {
+     "label": "Side F# key",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "aFs"
+     ],
+     "text": "left 1, left 2, left 3, right 1, side F♯ key"
+    }
+   ]
+  },
+  {
+   "midi": 67,
+   "id": "G4",
+   "name": "G4",
+   "full": "G4",
+   "concert": "B♭3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3"
+     ],
+     "text": "left 1, left 2, left 3"
+    }
+   ]
+  },
+  {
+   "midi": 68,
+   "id": "Gs4",
+   "name": "G♯4",
+   "full": "G♯4 / A♭4",
+   "concert": "B3",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2",
+      "L3",
+      "Gs"
+     ],
+     "text": "left 1, left 2, left 3, G♯ key"
+    }
+   ]
+  },
+  {
+   "midi": 69,
+   "id": "A4",
+   "name": "A4",
+   "full": "A4",
+   "concert": "C4",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1",
+      "L2"
+     ],
+     "text": "left 1, left 2"
+    }
+   ]
+  },
+  {
+   "midi": 70,
+   "id": "Bb4",
+   "name": "B♭4",
+   "full": "B♭4 / A♯4",
+   "concert": "D♭4",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Bis key",
+     "keys": [
+      "L1",
+      "bis"
+     ],
+     "text": "left 1, bis key"
+    },
+    {
+     "label": "Side B♭ key",
+     "keys": [
+      "L1",
+      "L2",
+      "sBb"
+     ],
+     "text": "left 1, left 2, side B♭"
+    },
+    {
+     "label": "One-and-one",
+     "keys": [
+      "L1",
+      "R1"
+     ],
+     "text": "left 1, right 1"
+    }
+   ]
+  },
+  {
+   "midi": 71,
+   "id": "B4",
+   "name": "B4",
+   "full": "B4",
+   "concert": "D4",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L1"
+     ],
+     "text": "left 1"
+    }
+   ]
+  },
+  {
+   "midi": 72,
+   "id": "C5",
+   "name": "C5",
+   "full": "C5",
+   "concert": "E♭4",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "L2"
+     ],
+     "text": "left 2"
+    },
+    {
+     "label": "Side C key",
+     "keys": [
+      "L1",
+      "sC"
+     ],
+     "text": "left 1, side C"
+    }
+   ]
+  },
+  {
+   "midi": 73,
+   "id": "Cs5",
+   "name": "C♯5",
+   "full": "C♯5 / D♭5",
+   "concert": "E4",
+   "register": "Middle",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [],
+     "text": "all keys open"
+    }
+   ]
+  },
+  {
+   "midi": 74,
+   "id": "D5",
+   "name": "D5",
+   "full": "D5",
+   "concert": "F4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "text": "octave key, left 1, left 2, left 3, right 1, right 2, right 3"
+    }
+   ]
+  },
+  {
+   "midi": 75,
+   "id": "Eb5",
+   "name": "E♭5",
+   "full": "E♭5 / D♯5",
+   "concert": "F♯4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2",
+      "R3",
+      "Eb"
+     ],
+     "text": "octave key, left 1, left 2, left 3, right 1, right 2, right 3, low E♭ key"
+    }
+   ]
+  },
+  {
+   "midi": 76,
+   "id": "E5",
+   "name": "E5",
+   "full": "E5",
+   "concert": "G4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "R2"
+     ],
+     "text": "octave key, left 1, left 2, left 3, right 1, right 2"
+    }
+   ]
+  },
+  {
+   "midi": 77,
+   "id": "F5",
+   "name": "F5",
+   "full": "F5",
+   "concert": "A♭4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "R1"
+     ],
+     "text": "octave key, left 1, left 2, left 3, right 1"
+    }
+   ]
+  },
+  {
+   "midi": 78,
+   "id": "Fs5",
+   "name": "F♯5",
+   "full": "F♯5 / G♭5",
+   "concert": "A4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "R2"
+     ],
+     "text": "octave key, left 1, left 2, left 3, right 2"
+    },
+    {
+     "label": "Side F# key",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "R1",
+      "aFs"
+     ],
+     "text": "octave key, left 1, left 2, left 3, right 1, side F♯ key"
+    }
+   ]
+  },
+  {
+   "midi": 79,
+   "id": "G5",
+   "name": "G5",
+   "full": "G5",
+   "concert": "B♭4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3"
+     ],
+     "text": "octave key, left 1, left 2, left 3"
+    }
+   ]
+  },
+  {
+   "midi": 80,
+   "id": "Gs5",
+   "name": "G♯5",
+   "full": "G♯5 / A♭5",
+   "concert": "B4",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "L3",
+      "Gs"
+     ],
+     "text": "octave key, left 1, left 2, left 3, G♯ key"
+    }
+   ]
+  },
+  {
+   "midi": 81,
+   "id": "A5",
+   "name": "A5",
+   "full": "A5",
+   "concert": "C5",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1",
+      "L2"
+     ],
+     "text": "octave key, left 1, left 2"
+    }
+   ]
+  },
+  {
+   "midi": 82,
+   "id": "Bb5",
+   "name": "B♭5",
+   "full": "B♭5 / A♯5",
+   "concert": "D♭5",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Bis key",
+     "keys": [
+      "oct",
+      "L1",
+      "bis"
+     ],
+     "text": "octave key, left 1, bis key"
+    },
+    {
+     "label": "Side B♭ key",
+     "keys": [
+      "oct",
+      "L1",
+      "L2",
+      "sBb"
+     ],
+     "text": "octave key, left 1, left 2, side B♭"
+    },
+    {
+     "label": "One-and-one",
+     "keys": [
+      "oct",
+      "L1",
+      "R1"
+     ],
+     "text": "octave key, left 1, right 1"
+    }
+   ]
+  },
+  {
+   "midi": 83,
+   "id": "B5",
+   "name": "B5",
+   "full": "B5",
+   "concert": "D5",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L1"
+     ],
+     "text": "octave key, left 1"
+    }
+   ]
+  },
+  {
+   "midi": 84,
+   "id": "C6",
+   "name": "C6",
+   "full": "C6",
+   "concert": "E♭5",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "L2"
+     ],
+     "text": "octave key, left 2"
+    },
+    {
+     "label": "Side C key",
+     "keys": [
+      "oct",
+      "L1",
+      "sC"
+     ],
+     "text": "octave key, left 1, side C"
+    }
+   ]
+  },
+  {
+   "midi": 85,
+   "id": "Cs6",
+   "name": "C♯6",
+   "full": "C♯6 / D♭6",
+   "concert": "E5",
+   "register": "Upper",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct"
+     ],
+     "text": "octave key"
+    }
+   ]
+  },
+  {
+   "midi": 86,
+   "id": "D6",
+   "name": "D6",
+   "full": "D6",
+   "concert": "F5",
+   "register": "Palm keys",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "pD"
+     ],
+     "text": "octave key, palm D"
+    }
+   ]
+  },
+  {
+   "midi": 87,
+   "id": "Eb6",
+   "name": "E♭6",
+   "full": "E♭6 / D♯6",
+   "concert": "F♯5",
+   "register": "Palm keys",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "pD",
+      "pEb"
+     ],
+     "text": "octave key, palm D, palm E♭"
+    }
+   ]
+  },
+  {
+   "midi": 88,
+   "id": "E6",
+   "name": "E6",
+   "full": "E6",
+   "concert": "G5",
+   "register": "Palm keys",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "pD",
+      "pEb",
+      "sE"
+     ],
+     "text": "octave key, palm D, palm E♭, side high E"
+    }
+   ]
+  },
+  {
+   "midi": 89,
+   "id": "F6",
+   "name": "F6",
+   "full": "F6",
+   "concert": "A♭5",
+   "register": "Palm keys",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "pD",
+      "pEb",
+      "pF",
+      "sE"
+     ],
+     "text": "octave key, palm D, palm E♭, palm F, side high E"
+    }
+   ]
+  },
+  {
+   "midi": 90,
+   "id": "Fs6",
+   "name": "F♯6",
+   "full": "F♯6 / G♭6",
+   "concert": "A5",
+   "register": "Palm keys",
+   "variants": [
+    {
+     "label": "Standard",
+     "keys": [
+      "oct",
+      "pD",
+      "pEb",
+      "pF",
+      "sE",
+      "hFs"
+     ],
+     "text": "octave key, palm D, palm E♭, palm F, side high E, high F♯ key"
+    }
+   ]
+  }
+ ]
+}

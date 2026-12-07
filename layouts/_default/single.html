@@ -1,0 +1,7 @@
+{{ define "main" }}
+{{ partial "crumbs.html" . }}
+<article><h1>{{ .Title }}</h1>{{ .Content }}</article>
+<h2>Related</h2>
+<ul>{{ range .CurrentSection.RegularPages.ByWeight }}{{ if and .RawContent (ne . $) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}
+<li><a href="{{ "/" | relURL }}">Alto sax fingering chart</a></li></ul>
+{{ end }}

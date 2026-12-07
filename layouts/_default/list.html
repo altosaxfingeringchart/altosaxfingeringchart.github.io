@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ partial "crumbs.html" . }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<ul class="grid">
+{{ range .RegularPages.ByWeight }}<li class="card">
+{{ if .RawContent }}<a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>{{ else }}<strong>{{ .Title }}</strong> <span class="muted">(coming soon)</span>{{ end }}
+<br><span class="muted">{{ .Description }}</span></li>{{ end }}
+</ul>
+<p><a class="btn" href="{{ "/" | relURL }}">Open the fingering chart</a></p>
+{{ end }}
